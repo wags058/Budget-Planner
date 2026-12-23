@@ -1,0 +1,23 @@
+# Private working budget and local saves
+budget-data.json
+.budget-data.json.*.tmp
+*.tmp
+# Build outputs and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+mobile-budget/out/
+*.apk
+*.aab
+*.zip
+# Signing material and credentials
+*.p12
+*.keystore
+*.jks
+*.pem
+*.key
+*.env
+.env.*
+signing-password.txt
+mobile-signing/

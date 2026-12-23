@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "settings": {
+    "font": "Segoe UI",
+    "fontSize": 10
+  },
+  "pages": {
+    "bills": [
+      {
+        "id": "regular-bills",
+        "name": "Regular bills",
+        "rows": [],
+        "excludeFromTotal": false
+      },
+      {
+        "id": "irregular-bills",
+        "name": "Irregular bills",
+        "rows": [],
+        "excludeFromTotal": true
+      }
+    ],
+    "income": [
+      {
+        "id": "regular-income",
+        "name": "Regular income",
+        "rows": [],
+        "excludeFromTotal": false
+      },
+      {
+        "id": "irregular-income",
+        "name": "Irregular income",
+        "rows": [],
+        "excludeFromTotal": true
+      }
+    ]
+  }
+}
